@@ -2,4 +2,5 @@ Welcome to the backup-formats wiki!
 
 # Formats
 
-[[Duplicacy]]
+- [[Duplicacy]]
+- [Restic (link to their own documentation)](https://restic.readthedocs.io/en/latest/100_references.html)
